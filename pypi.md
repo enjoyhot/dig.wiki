@@ -80,11 +80,15 @@ password = <your password goes here>
 username:<your user name goes here>
 password:<your password goes here>
 ```
-对于win7用户，upload前需运行setup.bat,然后键入如下命令
+对于win7用户，upload出现如下错误的话：
+```shell
+Upload failed (401): You must be identified to edit package information
+```
+需根据自己系统的配置修改[win7_configure.bat](https://github.com/enjoyhot/dig/blob/master/win7_configure.bat)，然后运行，之后再键入如下命令
 ```shell
 > python setup.py sdist upload
 ```
-之后收到**Server Response (200):OK**,上传成功
+之后收到**Server Response (200):OK**,表示上传成功
 
 ### 1.2.2 上传到正式服务器
 
